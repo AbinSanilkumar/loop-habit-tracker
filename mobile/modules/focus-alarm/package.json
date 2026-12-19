@@ -1,0 +1,12 @@
+{
+  "name": "focus-alarm",
+  "version": "0.1.0",
+  "description": "Native Android focus alarm scheduling and ringing service",
+  "main": "index.ts",
+  "private": true,
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
